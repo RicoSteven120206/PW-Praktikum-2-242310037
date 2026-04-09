@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 20px;
+    max-width: 60%;
+    border: 1px solid;
+}
+
+.header {
+    margin: 0;
+    border-bottom: 1px solid;
+}
+
+.margin h1 {
+    margin: 0;
+}
+
+.margin p {
+    margin: 0;
+}
+
+.name-h {
+    color: rgb(0, 254, 169);
+}
+
+.img-task {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.img-task img {
+    max-width: 70%;
+}
+
+.table-content {
+    display: flex;
+    justify-content: center;
+}
+
+.border-table {
+    border-collapse: collapse;
+    border: 1px #0a91ff;
+}
+
+.table-header {
+    background-color: #0a91ff;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+
